@@ -25,7 +25,7 @@ export const Navbar = () => {
               النائب / عادل النجار
             </div>
             <div className="text-[0.7rem] text-text-muted font-medium tracking-wide">
-              عضو مجلس الشعب
+              عضو مجلس النواب
             </div>
           </div>
         </div>

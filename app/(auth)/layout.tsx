@@ -14,7 +14,7 @@ const amiri = Amiri({
 
 export const metadata = {
   title: "تسجيل الدخول كموظف - النائب عادل النجار",
-  description: "عضو مجلس الشعب - دائرة دسوق · فوه · مطوبس",
+  description: "عضو مجلس النواب - دائرة دسوق · فوه · مطوبس",
 };
 
 export default function RootLayout({

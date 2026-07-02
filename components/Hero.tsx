@@ -27,7 +27,7 @@ export const Hero = () => (
         {/* Badge */}
         <div className="inline-flex items-center gap-2 bg-blue-faint border border-border text-blue text-[0.75rem] font-semibold tracking-[0.08em] uppercase px-5 py-[0.4rem] rounded-full mb-7 shadow-blue-sm">
           <span className="w-2 h-2 rounded-full bg-blue shrink-0" />
-          عضو مجلس الشعب — الفترة البرلمانية الحالية
+          عضو مجلس النواب — الفترة البرلمانية الحالية
         </div>
 
         {/* Name */}
